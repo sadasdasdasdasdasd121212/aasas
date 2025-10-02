@@ -1,0 +1,13 @@
+.coffee-card {
+  box-shadow: 6px 6px 4px grey;
+  border-radius: 12px;
+  margin: 6px;
+  padding: 0px 12px;
+  background-color: #fef9ff;
+  width: 3000px;
+  
+}
+
+.coffee-list {
+  display: flex;
+}
